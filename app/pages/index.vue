@@ -39,8 +39,15 @@
 
 <template>
   <div>
-    <ElInput :clearable="true" v-model="todo" placeholder="please input todo content" style="width: 200px;"></ElInput>
-    <ElButton type="primary" @click="onButtonClick()" :disabled="todo.trim() === ''">Add</ElButton>
+    <ElInput :clearable="true" v-model="todo" placeholder="please input todo content" style="
+      width: 400px;
+      height: 50px;
+      font-size: 20px;"></ElInput>
+    <ElButton type="primary" @click="onButtonClick()" :disabled="todo.trim() === ''" style="
+      height: 50px;
+      width: 80px;
+      font-size: 20px;  
+    ">Add</ElButton>
     <Todo v-for="item in todoList" :name="item.content" :id="item.id" @click="deleteTodo(item.id)"/>
   </div>
 </template>  
